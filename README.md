@@ -1,0 +1,2 @@
+# arils-trader
+FX
